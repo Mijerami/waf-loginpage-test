@@ -1,0 +1,15 @@
+2025/11/20 02:06:03 [warn] 1#1: "ssl_stapling" ignored, issuer certificate not found for certificate "/etc/nginx/conf/server.crt"
+2025/11/20 02:06:03 [notice] 1#1: ModSecurity-nginx v1.0.4 (rules loaded inline/local/remote: 0/925/0)
+2025/11/20 02:06:03 [notice] 1#1: libmodsecurity3 version 3.0.14
+2025/11/20 02:23:23 [warn] 1#1: "ssl_stapling" ignored, issuer certificate not found for certificate "/etc/nginx/conf/server.crt"
+2025/11/20 02:23:23 [notice] 1#1: ModSecurity-nginx v1.0.4 (rules loaded inline/local/remote: 0/925/0)
+2025/11/20 02:23:23 [notice] 1#1: libmodsecurity3 version 3.0.14
+2025/11/20 02:37:40 [warn] 1#1: "ssl_stapling" ignored, issuer certificate not found for certificate "/etc/nginx/conf/server.crt"
+2025/11/20 02:37:40 [notice] 1#1: ModSecurity-nginx v1.0.4 (rules loaded inline/local/remote: 0/925/0)
+2025/11/20 02:37:40 [notice] 1#1: libmodsecurity3 version 3.0.14
+2025/11/20 07:01:49 [warn] 1#1: "ssl_stapling" ignored, issuer certificate not found for certificate "/etc/nginx/conf/server.crt"
+2025/11/20 07:01:49 [notice] 1#1: ModSecurity-nginx v1.0.4 (rules loaded inline/local/remote: 0/925/0)
+2025/11/20 07:01:49 [notice] 1#1: libmodsecurity3 version 3.0.14
+2025/11/20 07:12:14 [warn] 1#1: "ssl_stapling" ignored, issuer certificate not found for certificate "/etc/nginx/conf/server.crt"
+2025/11/20 07:12:14 [notice] 1#1: ModSecurity-nginx v1.0.4 (rules loaded inline/local/remote: 0/925/0)
+2025/11/20 07:12:14 [notice] 1#1: libmodsecurity3 version 3.0.14

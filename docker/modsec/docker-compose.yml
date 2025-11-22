@@ -1,0 +1,14 @@
+services:
+  modsec:
+    image: owasp/modsecurity-crs:nginx
+    container_name: modsec
+    ports:
+      - "3000"
+    environment:
+      BACKEND: http://host.docker.internal:3000
+      PARANOIA: 1
+      ERRORLOG: "/var/log/nginx/error.log"
+      ACCESSLOG: "/var/log/nginx/access.log"
+      MODSEC_AUDIT_LOG: "/var/log/nginx/modsec_audit.log"
+    volumes:
+      - ./logs:/var/log/nginx
